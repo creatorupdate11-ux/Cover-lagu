@@ -1,1 +1,7 @@
+{
+  "name": "Lo-Fi Hook",
+  "musicgen_prompt": "lo-fi hip hop beat, warm electric piano, soft vinyl crackle, chill tempo",
+  "duration_sec": 20,
+  "target_lufs": -14
+}
 
