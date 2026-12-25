@@ -1,1 +1,2 @@
+"""Cover Engine package."""
 
