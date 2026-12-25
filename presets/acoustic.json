@@ -1,1 +1,7 @@
+{
+  "name": "Acoustic Warm",
+  "musicgen_prompt": "acoustic guitar cover, warm studio recording, soft percussion, relaxed tempo",
+  "duration_sec": 20,
+  "target_lufs": -14
+}
 
