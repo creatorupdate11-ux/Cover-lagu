@@ -1,1 +1,7 @@
+{
+  "name": "Indie Rock",
+  "musicgen_prompt": "indie rock guitar riff, punchy live drums, warm bassline, garage studio",
+  "duration_sec": 20,
+  "target_lufs": -14
+}
 
