@@ -1,1 +1,7 @@
+{
+  "name": "Melodic House",
+  "musicgen_prompt": "melodic deep house, warm pads, crisp kick, groovy bassline",
+  "duration_sec": 20,
+  "target_lufs": -14
+}
 
