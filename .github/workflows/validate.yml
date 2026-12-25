@@ -25,4 +25,3 @@ jobs:
       - name: Check Python syntax
         run: |
           python -m py_compile src/__init__.py src/mix_export.py src/app.py
-
