@@ -1,6 +1,8 @@
 gradio>=4.44.0
 torch
 torchaudio
-git+https://github.com/facebookresearch/audiocraft.git#egg=audiocraft
+transformers>=4.40.0
+accelerate
+soundfile
+scipy
 demucs
-
