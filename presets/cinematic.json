@@ -1,1 +1,7 @@
+{
+  "name": "Cinematic Score",
+  "musicgen_prompt": "cinematic orchestral strings, deep taiko drums, dramatic brass, trailer atmosphere",
+  "duration_sec": 20,
+  "target_lufs": -14
+}
 
