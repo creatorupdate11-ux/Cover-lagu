@@ -1,1 +1,7 @@
+{
+  "name": "Gamelan Fusion",
+  "musicgen_prompt": "indonesian gamelan percussion, bronze metallophone, kendang rhythm, meditative ensemble",
+  "duration_sec": 20,
+  "target_lufs": -14
+}
 
