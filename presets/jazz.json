@@ -1,1 +1,7 @@
+{
+  "name": "Jazz Lounge",
+  "musicgen_prompt": "smooth jazz piano trio, upright bass, soft brushed drums, warm lounge",
+  "duration_sec": 20,
+  "target_lufs": -14
+}
 
