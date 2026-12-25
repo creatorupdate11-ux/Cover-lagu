@@ -1,1 +1,7 @@
+{
+  "name": "Synthwave Retro",
+  "musicgen_prompt": "synthwave 80s analog synthesizers, gated snare, driving arpeggio, neon night",
+  "duration_sec": 20,
+  "target_lufs": -14
+}
 
