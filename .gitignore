@@ -1,1 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+input/
+output/
+*.wav
+*.mp3
+*.flac
+*.pt
+*.pth
+*.safetensors
+.DS_Store
 
